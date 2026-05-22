@@ -63,10 +63,10 @@ const initialReviews: Review[] = [
 
 const articles: Article[] = [
   { title: "Why do startups burn so much money?", likes: 7, date: "Feb 2025", url: "https://www.linkedin.com/pulse/why-do-startups-burn-so-much-money-kritagya-pradhan-ehszc" },
-  { title: "How Can You Build a Business in 100 Days with Revenue of 1 Crore?", likes: 15, date: "Apr 2024", url: "https://www.linkedin.com/pulse/how-can-you-build-business-100-days-with-revenue-1-crore-kritagya-pradhan-ehszc" },
-  { title: "The top 10 Indian beauty startups disrupting the market", likes: 13, date: "Dec 2023", url: "https://www.linkedin.com/pulse/top-10-indian-beauty-startups-disrupting-market-kritagya-pradhan-ehszc" },
-  { title: "Can Startups Survive Without Funding?", likes: 12, date: "Jun 2023", url: "https://www.linkedin.com/pulse/can-startups-survive-without-funding-kritagya-pradhan-ehszc" },
-  { title: "What are the 4 Stages of Startup Growth?", likes: 5, date: "Apr 2023", url: "https://www.linkedin.com/pulse/what-are-4-stages-startup-growth-kritagya-pradhan-ehszc" },
+  { title: "How Can You Build a Business in 100 Days with Revenue of 1 Crore?", likes: 15, date: "Apr 2024", url: "https://www.linkedin.com/pulse/how-can-you-build-business-100-days-revenue-1-crore-kritagya-pradhan-dlfwc/?trackingId=n%2FJwgD9%2FQ3OKpgMy6Uc74A%3D%3D" },
+  { title: "The top 10 Indian beauty startups disrupting the market", likes: 13, date: "Dec 2023", url: "https://www.linkedin.com/pulse/top-10-indian-beauty-startups-disrupting-market-kritagya-pradhan-yq7oc/?trackingId=n%2FJwgD9%2FQ3OKpgMy6Uc74A%3D%3D" },
+  { title: "Can Startups Survive Without Funding?", likes: 12, date: "Jun 2023", url: "https://www.linkedin.com/pulse/can-startups-survive-without-funding-kritagya-pradhan/?trackingId=n%2FJwgD9%2FQ3OKpgMy6Uc74A%3D%3D" },
+  { title: "What are the 4 Stages of Startup Growth?", likes: 5, date: "Apr 2023", url: "https://www.linkedin.com/pulse/what-4-stages-startup-growth-kritagya-pradhan/?trackingId=n%2FJwgD9%2FQ3OKpgMy6Uc74A%3D%3D" },
 ];
 
 export default function App() {
